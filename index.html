@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahariya Vishram Grah - Mahendipur Balaji</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sahariya Vishram Grah</h1>
+    <p>Comfortable Stay in Mahendipur Balaji</p>
+  </header>
+
+  <section id="rooms">
+    <h2>Room Types & Pricing</h2>
+    <table>
+      <tr><th>Room Type</th><th>Price (₹)</th></tr>
+      <tr><td>Double Bed AC</td><td>800 / 1000</td></tr>
+      <tr><td>Double Bed Cooler</td><td>500</td></tr>
+      <tr><td>Triple Bed AC</td><td>1200</td></tr>
+      <tr><td>Triple Bed Cooler</td><td>600</td></tr>
+      <tr><td>Four Bed AC</td><td>1500</td></tr>
+      <tr><td>Four Bed Cooler</td><td>800</td></tr>
+      <tr><td>Five Bed Cooler</td><td>1000</td></tr>
+    </table>
+    <p><b>Facilities:</b> Canteen, Parking (No TV)</p>
+  </section>
+
+  <section id="booking">
+    <h2>Book Your Stay</h2>
+    <form id="bookingForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <input type="date" name="checkin" required>
+      <select name="room" required>
+        <option value="">Select Room Type</option>
+        <option>Double Bed AC</option>
+        <option>Double Bed Cooler</option>
+        <option>Triple Bed AC</option>
+        <option>Triple Bed Cooler</option>
+        <option>Four Bed AC</option>
+        <option>Four Bed Cooler</option>
+        <option>Five Bed Cooler</option>
+      </select>
+      <button type="submit">Submit Booking</button>
+    </form>
+  </section>
+
+  <section id="payment">
+    <h2>Pay Advance</h2>
+    <p>Scan QR or click the button below to pay advance.</p>
+    <img src="images/upi_qr.png" alt="UPI QR Code" width="200">
+    <br>
+    <a href="upi://pay?pa=6378533378@ybl&pn=Sahariya%20Vishram%20Grah&cu=INR">
+      <button class="pay-btn">Pay Advance</button>
+    </a>
+    <p><b>UPI ID:</b> 6378533378@ybl</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><b>Phone:</b> 6378533378</p>
+    <p><b>Location:</b> Mahendipur Balaji</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Sahariya Vishram Grah. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
